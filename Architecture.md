@@ -6,6 +6,6 @@ StockTrader will be implemented with the following technologies:
 
 In addition to the entry file, there will be two scripts involved in the project:
 
-`investments.js`: This file will handle the logic for tracking and randomly updating the stock price using Math.rand(), as well as tracking the user's current funds and investment strategy.
+`investments.js`: This file will handle the logic for tracking and randomly updating the stock price using Math.rand(), as well as updating the user's current funds and investment strategy.
 
 `ticker.js`: This file will be responsible for updating the parameters of the stock price chart with each stock tick - most importantly, updating the minimum and maximum values of the graph as the stock price increases and decreases in value.
