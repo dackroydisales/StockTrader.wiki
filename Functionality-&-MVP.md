@@ -16,10 +16,11 @@ MVP 2: Real-time functionality
 * Market phase renders market data over a 2-second interval
 * Information text guides player through each phase
 * Styling/CSS
+* Allow player to choose display style (simple)
 * Bugfixes/design tweaks
 
 Bonus Features
-* Allow player to choose display style
+* Allow player to choose display style (moderate)
 * Allow player to choose flat (random), bear or bull market
 * Add sound effects for market outcomes and game outcome (and mute button)
 
