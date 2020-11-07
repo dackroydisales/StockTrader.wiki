@@ -18,7 +18,7 @@ MVP 2: Real-time functionality
 * Styling/CSS
 * Bugfixes/design tweaks
 
-MVP 3: Additional features
+Bonus Features
 * Allow player to choose display style
 * Allow player to choose flat (random), bear or bull market
 * Add sound effects for market outcomes and game outcome (and mute button)
