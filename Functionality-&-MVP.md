@@ -15,7 +15,12 @@ MVP 2: Real-time functionality
 * Gameplay loop added - market phase and investment phase cycle on specified intervals
 * Market phase renders market data over a 2-second interval
 * Information text guides player through each phase
-* Added gameplay features and CSS
+* Styling/CSS
 * Bugfixes/design tweaks
+
+MVP 3: Additional features
+* Allow player to choose display style
+* Allow player to choose flat (random), bear or bull market
+* Add sound effects for market outcomes and game outcome (and mute button)
 
 In addition, this project will include a production README.
